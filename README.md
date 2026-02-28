@@ -1,1 +1,2 @@
 Tic Tac Toe is a sleek, browser-based game featuring a cyberpunk neon aesthetic. Play against a smart AI bot or challenge a friend locally. The bot uses strategic logic on Hard mode — blocking your wins, targeting center and corners. Includes a live scoreboard, difficulty toggle, animated transitions, and satisfying visual feedback — all in pure vanilla HTML, CSS, and JavaScript. No frameworks, no dependencies.
+URL of game:https://tic-tac-toe-by-aayush.netlify.app/
